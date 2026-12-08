@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -156,7 +157,10 @@ fun McHostApp() {
 @Composable
 private fun BottomBar(current: Dest, onSelect: (Dest) -> Unit) {
     Row(
-        Modifier.fillMaxWidth().background(Color(0xFF0A0C0A)).border(1.dp, Line, RoundedCornerShape(0.dp)).padding(vertical = 6.dp)
+        Modifier.fillMaxWidth().background(Color(0xFF0A0C0A))
+            .border(1.dp, Line, RoundedCornerShape(0.dp))
+            .navigationBarsPadding()
+            .padding(vertical = 6.dp)
     ) {
         navItems.forEach { item ->
             val selected = when (item.dest) {

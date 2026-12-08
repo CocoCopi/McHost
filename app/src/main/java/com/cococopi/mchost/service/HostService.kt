@@ -1,8 +1,8 @@
 package com.cococopi.mchost.service
 
 import android.app.Notification
-import android.app.NotificationCompat
 import android.app.NotificationManager
+import androidx.core.app.NotificationCompat
 import android.app.PendingIntent
 import android.app.Service
 import android.content.Context

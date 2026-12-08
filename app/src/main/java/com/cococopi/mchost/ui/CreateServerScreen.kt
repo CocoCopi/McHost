@@ -37,6 +37,7 @@ import androidx.compose.ui.unit.sp
 import com.cococopi.mchost.data.Catalog
 import com.cococopi.mchost.data.Repo
 import com.cococopi.mchost.model.Server
+import com.cococopi.mchost.ui.theme.Gold
 import com.cococopi.mchost.ui.theme.Green
 import com.cococopi.mchost.ui.theme.GreenDim
 import com.cococopi.mchost.ui.theme.GreenSoft
